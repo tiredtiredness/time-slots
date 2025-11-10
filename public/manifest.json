@@ -4,7 +4,7 @@
   "description": "A simple and convenient way to schedule time slots. Add clients, plan appointments, and keep your calendar organized — anytime, anywhere.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "background_color": "#fff",
   "theme_color": "#fff",
   "icons": [
     {
